@@ -1,0 +1,4 @@
+com\sofka\questions\validationQuestion.class
+com\sofka\pages\ComprasPage.class
+com\sofka\tasks\ComprasTask.class
+com\sofka\stepdefinitions\CompraStepDefinition.class
